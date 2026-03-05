@@ -1,2 +1,0 @@
-# Oja
-Oja digital 
